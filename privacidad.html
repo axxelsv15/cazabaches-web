@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso de privacidad · Cazabaches</title>
+<link rel="icon" href="icons/favicon-32.png">
+<style>
+  :root{--ink:#1f2328;--mut:#5f6672;--line:#e4e7ec;--y:#ffcc00}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#f6f7f9}
+  header{background:var(--y);padding:28px 20px 24px}
+  header .in,main{max-width:720px;margin:0 auto}
+  header a{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:20px}
+  header img{width:40px;height:40px;border-radius:10px}
+  h1{font-size:30px;line-height:1.2;margin:18px 0 4px}
+  header p{margin:0;color:#4a3d00}
+  main{padding:8px 20px 60px}
+  section{background:#fff;border-radius:18px;padding:20px 22px;margin:16px 0;box-shadow:0 1px 3px rgba(31,35,40,.08)}
+  h2{font-size:20px;margin:0 0 8px}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:4px 0}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}
+  th{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
+  .fill{background:#fff1dd;color:#8a4a00;border-radius:6px;padding:0 5px;font-weight:700}
+  .muted{color:var(--mut);font-size:14px}
+  #borrar{border:2px solid #f3c2bd}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a href="./"><img src="icons/icon-192.png" alt="">Cazabaches</a>
+  <h1>Aviso de privacidad</h1>
+  <p>Última actualización: 17 de diciembre de 2026</p>
+</div></header>
+<main>
+
+<section>
+  <h2>En corto</h2>
+  <ul>
+    <li>Puedes jugar <b>sin dar tu nombre real, correo ni teléfono</b>.</li>
+    <li>Lo que publicas (foto del bache, ubicación del bache, tu apodo y tu alcaldía) se ve en el mapa y en el ranking.</li>
+    <li><b>No vendemos tus datos</b> ni mostramos anuncios.</li>
+    <li>Puedes <a href="#borrar">borrar tu cuenta</a> cuando quieras desde la app.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Quién es responsable de tus datos</h2>
+  <p><span class="fill">[NOMBRE O RAZÓN SOCIAL]</span> ("Cazabaches"), con domicilio en <span class="fill">[DOMICILIO]</span>, es responsable del tratamiento de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+  <p>Contacto para cualquier tema de privacidad: <span class="fill">[CORREO DE CONTACTO]</span></p>
+</section>
+
+<section>
+  <h2>Qué datos usamos y para qué</h2>
+  <table>
+    <tr><th>Dato</th><th>Para qué</th></tr>
+    <tr><td>Identificador de cuenta (se crea solo, sin datos tuyos)</td><td>Guardar tu progreso, colección y puntos.</td></tr>
+    <tr><td>Correo electrónico (solo si eliges entrar con correo)</td><td>Mandarte el acceso a tu cuenta. No mandamos publicidad.</td></tr>
+    <tr><td>Apodo y alcaldía o municipio</td><td>Mostrarte en el ranking y sumar puntos a tu equipo. Es público.</td></tr>
+    <tr><td>Foto del bache y su ubicación exacta</td><td>Ponerlo en el mapa para que todos lo vean y armar el reporte a tu gobierno. Es público. Te pedimos fotografiar solo el bache, sin caras ni placas.</td></tr>
+    <tr><td>Ubicación de tu celular</td><td>Mostrarte los baches cerca y avisarte si vas a pasar por uno. Se usa en tu celular; no guardamos tu recorrido.</td></tr>
+    <tr><td>Zona aproximada al pedir el Escuadrón Antibache</td><td>Saber en qué zonas hace falta el servicio. Se guarda redondeada (unos 100 m) y solo se publica el conteo por zona.</td></tr>
+    <tr><td>Nombre, WhatsApp y zona (solo si te registras como talachero)</td><td>Contactarte para unirte al Escuadrón. Nunca se publica.</td></tr>
+    <tr><td>Folio de reporte oficial (si lo escribes)</td><td>Darle seguimiento al bache.</td></tr>
+    <tr><td>Nombre, correo, tipo de celular y alcaldía (solo si te apuntas en la lista de espera de la página web)</td><td>Invitarte a probar la app antes que nadie y avisarte cuando salga en tu celular. Nunca se publica.</td></tr>
+  </table>
+  <p class="muted">Las fotos de daños a tu coche y tus tickets para un reclamo <b>se quedan solo en tu celular</b>; no se suben a nuestros servidores.</p>
+  <p class="muted">No pedimos datos personales sensibles.</p>
+</section>
+
+<section>
+  <h2>Con quién se comparten</h2>
+  <ul>
+    <li><b>Supabase</b>: guarda la base de datos y las fotos. Sus servidores pueden estar fuera de México.</li>
+    <li><b>Netlify</b>: aloja la app.</li>
+    <li><b>OpenStreetMap / Nominatim / Overpass</b>: reciben coordenadas para mostrar el mapa, saber la calle de un bache y encontrar vulcanizadoras cercanas.</li>
+    <li><b>Tu gobierno local</b>: solo cuando tú decides mandar el reporte, desde tu propio WhatsApp o desde su sitio.</li>
+  </ul>
+  <p>Estos proveedores solo usan los datos para darnos su servicio. No necesitamos tu consentimiento para estas transferencias, de acuerdo con la ley.</p>
+</section>
+
+<section>
+  <h2>Tus derechos (ARCO)</h2>
+  <p>Puedes pedir acceso, corrección, cancelación u oposición al uso de tus datos, o retirar tu consentimiento, escribiendo a <span class="fill">[CORREO DE CONTACTO]</span> con tu apodo y lo que necesitas. Te contestamos en un máximo de 20 días hábiles.</p>
+  <p>Si crees que no respetamos tus derechos, puedes acudir a la autoridad de protección de datos personales.</p>
+</section>
+
+<section id="borrar">
+  <h2>Cómo borrar tu cuenta</h2>
+  <ol>
+    <li>Abre Cazabaches y ve a <b>Perfil</b>.</li>
+    <li>Toca <b>Borrar mi cuenta</b> y vuelve a tocar para confirmar.</li>
+  </ol>
+  <p><b>Se borra:</b> tu cuenta, tu correo (si lo diste), tu apodo, tus fotos, tus confirmaciones y votos, tu solicitud del Escuadrón y tu registro como talachero.</p>
+  <p><b>Se queda, sin tu nombre:</b> la ubicación y el tipo de los baches que reportaste, para que el mapa siga siendo útil para todos.</p>
+  <p>Si ya no tienes la app, escríbenos a <span class="fill">[CORREO DE CONTACTO]</span> con tu apodo y lo borramos en un máximo de 20 días hábiles.</p>
+</section>
+
+<section>
+  <h2>Menores de edad</h2>
+  <p>Cazabaches no está dirigida a menores de 13 años. Si eres menor de 18, usa la app con permiso de tu mamá, papá o tutor, y nunca captures en la calle sin un adulto.</p>
+</section>
+
+<section>
+  <h2>Cambios a este aviso</h2>
+  <p>Si cambiamos este aviso, lo publicamos en esta página con la nueva fecha.</p>
+</section>
+
+</main>
+</body>
+</html>
